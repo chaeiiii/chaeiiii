@@ -4,11 +4,7 @@
 
 <h3 align="center">My Projects &amp; Experiences</h3>
 
-<p align="center">프로젝트와 연구 경험, 담당 업무 및 주요 성과를 자세히 정리했습니다.</p>
-
-<p align="center">
-  <a href="https://chaeiiii.github.io/index.html"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-38536C?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore My Portfolio"></a>
-</p>
+<p align="center">🌐 프로젝트와 연구 경험, 담당 업무 및 주요 성과는 <a href="https://chaeiiii.github.io/index.html"><strong>Portfolio Website</strong></a>에서 자세히 확인하실 수 있습니다.</p>
 
 ## About Me
 
