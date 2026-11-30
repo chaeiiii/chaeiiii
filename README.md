@@ -19,7 +19,7 @@
 | **KIRC Genomic Prognosis**<br>Personal Project | 임상·유전자 발현 기반 신장암 예후 예측 | 데이터 통합, CoxNet 생존분석, 모델 평가, Streamlit 구현 | [상세 보기](https://chaeiiii.github.io/index.html#kirc) · [Code](https://github.com/chaeiiii/kirc-genomic-prognosis) |
 | **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 초기 임상데이터 구축·모델 실험 참여, 이후 RAG·LLM 및 관리 계획 API 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
 | **Epigenomic Analysis of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른 인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합, 유전체 영역 비교, 결과 검증 및 시각화 | [상세 보기](https://chaeiiii.github.io/index.html#enhancers) |
-| **CXR-Insight**<br>Team Project · Private | 흉부 X-ray 기반 의료영상 분류 | 딥러닝 기반 의료영상 분석 팀 프로젝트 참여 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) |
+| **CXR-Insight**<br>Team Project | 흉부 X-ray 기반 심비대·폐부종·흉수 다중 소견 탐지 | 의료영상 데이터 분석·데이터셋 구축, Streamlit 웹 개발, 모델·Grad-CAM 연동 및 PDF 보고서 구현 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) · [Code](https://github.com/Hyeryeong16/CXR-Insight) |
 | **ASMR Recommender**<br>Personal Project · In Development | 사용자 취향 기반 콘텐츠 추천 서비스 | 추천 방식 설계, 사용자 행동 반영 및 AI 개발 도구 활용 웹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [Code](https://github.com/chaeiiii/asmr-recommender) |
 
 <details>
@@ -88,10 +88,32 @@
 
 **Tech:** Linux · Bash / Shell · Trim Galore · Bowtie2 · SAMtools · Sambamba · MACS3 · BEDTools · HOMER · deepTools · ROSE · UCSC Genome Browser
 
-### CXR-Insight
-*Medical Imaging · Deep Learning · Team Project · Private*
+### [CXR-Insight](https://github.com/Hyeryeong16/CXR-Insight)
+*Medical Imaging · Deep Learning · Team Project*
 
-흉부 X-ray 영상에 딥러닝 기술을 적용한 의료영상 분류 팀 프로젝트입니다.
+흉부 X-ray 영상에서 심비대·폐부종·흉수를 동시에 예측하고, 소견별 예측 결과와 Grad-CAM(예측에 영향을 준 영상 영역)을 확인할 수 있는 웹 애플리케이션입니다.
+
+**My Contributions**
+
+- MIMIC-CXR-JPG의 CheXpert, Metadata, Split 데이터 구조와 환자·검사·이미지 식별자 관계 분석
+- 소견별 양성·음성·결측·불확실 라벨 및 단일·복합 소견 분포 분석
+- 메타데이터 병합, AP·PA 촬영 영상 선정 및 촬영 방향 비율을 유지한 학습 데이터 샘플링
+- 이미지 중복 및 학습·검증·테스트 데이터 간 환자 중복 여부 검토
+- Streamlit 기반 이미지 업로드, 모델 추론 결과 표시, 확대 가능한 영상 뷰어 및 소견별 Grad-CAM 연동
+- 분석 결과와 시각화 자료를 포함한 PDF 보고서 생성 및 다운로드 기능 구현
+
+**Team Results & Validation**
+
+- 최종 모델 기준 이미지 13,360장 (Train 9,999 / Validation 1,077 / Test 2,284)
+- 최종 모델: DenseNet121 (ImageNet 사전학습), U-ignore(불확실 라벨의 손실 계산 제외), 클래스 가중치 적용
+- Test AUROC: 심비대 0.734, 폐부종 0.791, 흉수 0.844
+- 소견별 민감도·특이도·F1, Bootstrap 기반 95% 신뢰구간 및 단일·복합 소견 성능 비교
+
+팀 전체의 모델 성능이며, 교육·연구용 프로젝트로 실제 임상적 유효성은 검증하지 않았습니다. 결측 라벨을 음성으로 처리한 데이터 구성에는 한계가 있으며 Grad-CAM은 실제 병변 위치를 확정하지 않습니다.
+
+**Tech:** Python · Pandas · NumPy · Matplotlib · Seaborn · PyTorch · Streamlit · Plotly · Pillow · ReportLab
+
+[소스코드](https://github.com/Hyeryeong16/CXR-Insight) · [최종 평가 결과](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/metrics_binary_with_ci.csv)
 
 ### [ASMR Recommender](https://github.com/chaeiiii/asmr-recommender)
 *Personalization · Personal Project · In Development*
