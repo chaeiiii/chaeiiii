@@ -6,11 +6,24 @@
 
 <p align="center">🌐 프로젝트와 연구 경험, 담당 업무 및 주요 성과는 <a href="https://chaeiiii.github.io/index.html"><strong>Portfolio Website</strong></a>에서 자세히 확인하실 수 있습니다.</p>
 
+<p align="center"><a href="#about-me">About Me</a> &nbsp;·&nbsp; <a href="#selected-projects">Selected Projects</a> &nbsp;·&nbsp; <a href="#tech-stack">Tech Stack</a></p>
+
 ## About Me
 
 생명정보학과 인공지능을 전공하며 유전체, 임상데이터, 의료영상 등 다양한 데이터를 분석해 왔습니다. 데이터 분석, 예측 모델링 및 AI 기술을 활용한 프로젝트를 진행하고 있으며, 데이터의 특성을 고려한 분석과 결과의 신뢰성 및 해석 가능성을 중요하게 생각합니다.
 
 ## Selected Projects
+
+| Project | 주요 내용 | 담당 역할 | Details |
+| --- | --- | --- | --- |
+| **KIRC Genomic Prognosis**<br>Personal Project | 임상·유전자 발현 기반 신장암 예후 예측 | 데이터 통합, CoxNet 생존분석, 모델 평가, Streamlit 구현 | [상세 보기](https://chaeiiii.github.io/index.html#kirc) · [Code](https://github.com/chaeiiii/kirc-genomic-prognosis) |
+| **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 초기 임상데이터 구축·모델 실험 참여, 이후 RAG·LLM 및 관리 계획 API 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
+| **Epigenomic Analysis of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른 인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합, 유전체 영역 비교, 결과 검증 및 시각화 | [상세 보기](https://chaeiiii.github.io/index.html#enhancers) |
+| **CXR-Insight**<br>Team Project · Private | 흉부 X-ray 기반 의료영상 분류 | 딥러닝 기반 의료영상 분석 팀 프로젝트 참여 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) |
+| **ASMR Recommender**<br>Personal Project · In Development | 사용자 취향 기반 콘텐츠 추천 서비스 | 추천 방식 설계, 사용자 행동 반영 및 AI 개발 도구 활용 웹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [Code](https://github.com/chaeiiii/asmr-recommender) |
+
+<details>
+<summary><strong>프로젝트별 수행 업무 및 결과 더 보기</strong></summary>
 
 ### [KIRC Genomic Prognosis](https://github.com/chaeiiii/kirc-genomic-prognosis)
 *Bioinformatics · Machine Learning · Personal Project*
@@ -93,46 +106,16 @@
 
 **Project Stack:** Next.js · TypeScript · FastAPI · PostgreSQL · Docker
 
+</details>
+
 ## Tech Stack
 
-**Programming Languages**
-
-데이터 추출 및 처리, 분석 코드 작성
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-38536C?style=flat-square)
-
-**Data Analysis**
-
-데이터 전처리 및 통합, 결측률과 데이터 품질 검토
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Machine Learning & Deep Learning**
-
-예측 모델 학습, 생존분석, 성능 비교 및 예측 결과 해석
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-survival](https://img.shields.io/badge/scikit--survival-38536C?style=flat-square)
-
-**Generative AI & RAG**
-
-문서 청킹, 임베딩, 벡터 검색 및 관련도 재정렬, LLM 연동
-
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-B28A16?style=flat-square&logo=huggingface&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-38536C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white)
-
-**Bioinformatics**
-
-시퀀싱 데이터 처리, 유전체 영역 통합, 신호 비교 및 시각화
-
-`Trim Galore` · `Bowtie2` · `SAMtools` · `Sambamba` · `MACS3` · `BEDTools` · `deepTools` · `HOMER` · `ROSE` · `IGV` · `UCSC Genome Browser`
-
-**Application Development**
-
-분석 결과 대시보드 구현, API 기반 기능 연동 및 데이터베이스 활용 경험
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Development Environment & Tools**
-
-Linux 서버 환경 분석, 개발 환경 및 코드 버전 관리
-
-![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white) ![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+| 분야 | 기술 | 활용 경험 |
+| --- | --- | --- |
+| **Programming Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-38536C?style=flat-square) | 데이터 추출 및 처리, 분석 코드 작성 |
+| **Data Analysis** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) | 데이터 전처리 및 통합, 결측률과 데이터 품질 검토 |
+| **Machine Learning & Deep Learning** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-survival](https://img.shields.io/badge/scikit--survival-38536C?style=flat-square) ![TabPFN](https://img.shields.io/badge/TabPFN-38536C?style=flat-square) | 예측 모델 학습, 생존분석, 성능 비교 및 예측 결과 해석 |
+| **Generative AI & RAG** | ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-B28A16?style=flat-square&logo=huggingface&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-38536C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-49766B?style=flat-square) | 문서 청킹, 임베딩, 벡터 검색 및 관련도 재정렬, LLM 연동 |
+| **Bioinformatics** | `Trim Galore` · `Bowtie2` · `SAMtools` · `Sambamba` · `MACS3` · `BEDTools` · `deepTools` · `HOMER` · `ROSE` · `IGV` · `UCSC Genome Browser` | 시퀀싱 데이터 처리, 유전체 영역 통합, 신호 비교 및 시각화 |
+| **Application Development** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-38536C?style=flat-square) | 분석 결과 대시보드 구현, API 기반 기능 연동 및 데이터베이스 활용 경험 |
+| **Development Environment & Tools** | ![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white) ![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) | Linux 서버 환경 분석, 개발 환경 및 코드 버전 관리 |
