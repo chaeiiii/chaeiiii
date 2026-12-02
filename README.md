@@ -17,7 +17,7 @@
 | Project | 주요 내용 | 담당 역할 | Details |
 | --- | --- | --- | --- |
 | **KIRC Genomic Prognosis**<br>Personal Project | 임상·유전자 발현 기반 신장암 예후 예측 | 데이터 통합, CoxNet 생존분석, 모델 평가, Streamlit 구현 | [상세 보기](https://chaeiiii.github.io/index.html#kirc) · [Code](https://github.com/chaeiiii/kirc-genomic-prognosis) |
-| **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 초기 임상데이터 구축·모델 실험 참여, 이후 RAG·LLM 및 관리 계획 API 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
+| **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 환자 선정·임상데이터 추출 및 전처리·모델 비교 실험 참여, RAG·LLM 및 퇴원 관리 지원 기능 개발 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
 | **Epigenomic Analysis of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른 인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합, 유전체 영역 비교, 결과 검증 및 시각화 | [상세 보기](https://chaeiiii.github.io/index.html#enhancers) |
 | **CXR-Insight**<br>Team Project | 흉부 X-ray 기반 심비대·폐부종·흉수 다중 소견 탐지 | 의료영상 EDA, 메타데이터 통합·샘플링, 데이터 품질 검토, Streamlit 추론·시각화 및 PDF 보고서 구현 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) · [Code](https://github.com/Hyeryeong16/CXR-Insight) |
 | **ASMR Recommender**<br>Personal Project · In Development | 사용자 취향 및 행동 데이터 기반 개인화 ASMR 추천 서비스 | 콘텐츠 데이터 수집·가공, 사용자 선호도 정량화, 행동 데이터 설계, 개인화 추천 및 랭킹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [Code](https://github.com/chaeiiii/asmr-recommender) |
@@ -44,7 +44,7 @@
 
 심부전 환자의 퇴원 후 30일 재입원 위험을 예측하고, 환자별 위험요인과 진료지침을 활용하여 의료진의 퇴원 관리 및 환자 교육을 지원하는 시스템입니다.
 
-**My Role:** 초기 프로젝트 기획, 임상데이터 구축 및 머신러닝 실험에 참여했으며, 11월 9일 이후 진료지침 기반 RAG·LLM 및 관리 계획 API 개발을 전담하고 있습니다. 최종 예측 모델과 SHAP 기반 위험요인 분석, 사용자 화면 및 데이터베이스는 다른 팀원들이 담당합니다.
+**My Role:** 프로젝트 기획부터 분석 대상 환자 선정, 임상데이터 추출·전처리, 머신러닝 모델 비교 실험에 참여했습니다. 현재는 환자 임상정보와 재입원 위험 요인, 진료지침을 활용한 RAG·LLM 파이프라인 및 환자별 퇴원 관리 지원 기능 개발을 전담하고 있습니다. 최종 예측 모델과 SHAP 기반 위험요인 분석, 사용자 화면 및 데이터베이스는 다른 팀원들이 담당합니다.
 
 **Clinical Data Analysis & Preprocessing**
 
