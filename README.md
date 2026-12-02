@@ -19,7 +19,7 @@
 | **KIRC Genomic Prognosis**<br>Personal Project | 임상·유전자 발현 기반 신장암 예후 예측 | 데이터 통합, CoxNet 생존분석, 모델 평가, Streamlit 구현 | [상세 보기](https://chaeiiii.github.io/index.html#kirc) · [Code](https://github.com/chaeiiii/kirc-genomic-prognosis) |
 | **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 초기 임상데이터 구축·모델 실험 참여, 이후 RAG·LLM 및 관리 계획 API 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
 | **Epigenomic Analysis of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른 인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합, 유전체 영역 비교, 결과 검증 및 시각화 | [상세 보기](https://chaeiiii.github.io/index.html#enhancers) |
-| **CXR-Insight**<br>Team Project | 흉부 X-ray 기반 심비대·폐부종·흉수 다중 소견 탐지 | 의료영상 데이터 분석·데이터셋 구축, Streamlit 웹 개발, 모델·Grad-CAM 연동 및 PDF 보고서 구현 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) · [Code](https://github.com/Hyeryeong16/CXR-Insight) |
+| **CXR-Insight**<br>Team Project | 흉부 X-ray 기반 심비대·폐부종·흉수 다중 소견 탐지 | 의료영상 EDA, 메타데이터 통합·샘플링, 데이터 품질 검토, Streamlit 추론·시각화 및 PDF 보고서 구현 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) · [Code](https://github.com/Hyeryeong16/CXR-Insight) |
 | **ASMR Recommender**<br>Personal Project · In Development | 사용자 취향 및 행동 데이터 기반 개인화 ASMR 추천 서비스 | 콘텐츠 데이터 수집·가공, 사용자 선호도 정량화, 행동 데이터 설계, 개인화 추천 및 랭킹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [Code](https://github.com/chaeiiii/asmr-recommender) |
 
 <details>
@@ -89,31 +89,32 @@
 **Tech:** Linux · Bash / Shell · Trim Galore · Bowtie2 · SAMtools · Sambamba · MACS3 · BEDTools · HOMER · deepTools · ROSE · UCSC Genome Browser
 
 ### [CXR-Insight](https://github.com/Hyeryeong16/CXR-Insight)
-*Medical Imaging · Deep Learning · Team Project*
+*Exploratory Data Analysis · Data Quality · Medical Imaging · Deep Learning · Team Project*
 
-흉부 X-ray 영상에서 심비대·폐부종·흉수를 동시에 예측하고, 소견별 예측 결과와 Grad-CAM(예측에 영향을 준 영상 영역)을 확인할 수 있는 웹 애플리케이션입니다.
+하나의 흉부 X-ray에서 심비대(심장 크기 증가), 폐부종(폐에 체액이 축적된 상태), 흉수(흉막강에 체액이 축적된 상태)가 함께 나타날 수 있다는 점을 고려해, 세 소견을 동시에 예측하고 결과와 예측 근거 영역을 확인하는 웹 애플리케이션을 개발했습니다.
 
 **My Contributions**
 
-- MIMIC-CXR-JPG의 CheXpert, Metadata, Split 데이터 구조와 환자·검사·이미지 식별자 관계 분석
-- 소견별 양성·음성·결측·불확실 라벨 및 단일·복합 소견 분포 분석
-- 메타데이터 병합, AP·PA 촬영 영상 선정 및 촬영 방향 비율을 유지한 학습 데이터 샘플링
-- 이미지 중복 및 학습·검증·테스트 데이터 간 환자 중복 여부 검토
+- MIMIC-CXR-JPG의 CheXpert, Metadata, Split 데이터 구조와 환자·검사·이미지 식별자 관계 파악 및 메타데이터 병합
+- 소견별 양성·음성·결측·불확실 라벨 분포, 단일·복합 소견 분포 탐색적 분석(EDA)
+- AP·PA 촬영 영상 선정 및 촬영 방향 비율을 유지한 학습 데이터 샘플링
+- 이미지 중복 및 학습·검증·테스트 데이터 간 환자 중복 여부 점검 등 데이터 품질 검토
 - Streamlit 기반 이미지 업로드, 모델 추론 결과 표시, 확대 가능한 영상 뷰어 및 소견별 Grad-CAM 연동
-- 분석 결과와 시각화 자료를 포함한 PDF 보고서 생성 및 다운로드 기능 구현
+- 예측 결과와 시각화 자료를 포함한 PDF 보고서 생성·다운로드 기능 구현
 
 **Team Results & Validation**
 
-- 최종 모델 기준 이미지 13,360장 (Train 9,999 / Validation 1,077 / Test 2,284)
-- 최종 모델: DenseNet121 (ImageNet 사전학습), U-ignore(불확실 라벨의 손실 계산 제외), 클래스 가중치 적용
+- 최종 데이터셋: 이미지 13,360장 (Train 9,999 / Validation 1,077 / Test 2,284)
+- 최종 모델: DenseNet121 (ImageNet 사전학습), U-ignore, 학습 데이터 분포 기반 클래스 가중치 적용
+- Validation 기반 소견별 판정 임계값 검토 및 독립 Test 데이터 성능 평가
 - Test AUROC: 심비대 0.734, 폐부종 0.791, 흉수 0.844
-- 소견별 민감도·특이도·F1, Bootstrap 기반 95% 신뢰구간 및 단일·복합 소견 성능 비교
+- 소견별 민감도·특이도·F1, Bootstrap 기반 95% 신뢰구간, 혼동행렬 및 단일·복합 소견 그룹별 성능 비교
 
-팀 전체의 모델 성능이며, 교육·연구용 프로젝트로 실제 임상적 유효성은 검증하지 않았습니다. 결측 라벨을 음성으로 처리한 데이터 구성에는 한계가 있으며 Grad-CAM은 실제 병변 위치를 확정하지 않습니다.
+위 성능 및 모델 비교·임계값 분석은 팀 전체 결과입니다. 교육·연구용 프로젝트로 실제 임상적 유효성은 검증하지 않았습니다. 세 소견이 모두 결측인 사례는 제외하고 나머지 결측 라벨은 음성으로 처리했으며, 불확실 라벨은 해당 소견의 학습 손실 및 소견별 평가에서 제외했습니다. Grad-CAM은 실제 병변 위치를 확정하지 않습니다.
 
 **Tech:** Python · Pandas · NumPy · Matplotlib · Seaborn · PyTorch · Streamlit · Plotly · Pillow · ReportLab
 
-[소스코드](https://github.com/Hyeryeong16/CXR-Insight) · [최종 평가 결과](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/metrics_binary_with_ci.csv)
+[소스코드](https://github.com/Hyeryeong16/CXR-Insight) · [최종 평가 결과](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/metrics_binary_with_ci.csv) · [그룹별 성능](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/finding_groups.csv)
 
 ### [ASMR Recommender](https://github.com/chaeiiii/asmr-recommender)
 *User Behavior Data · Personalized Recommendation · Personal Project · In Development*
