@@ -20,7 +20,7 @@
 | **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 초기 임상데이터 구축·모델 실험 참여, 이후 RAG·LLM 및 관리 계획 API 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
 | **Epigenomic Analysis of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른 인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합, 유전체 영역 비교, 결과 검증 및 시각화 | [상세 보기](https://chaeiiii.github.io/index.html#enhancers) |
 | **CXR-Insight**<br>Team Project | 흉부 X-ray 기반 심비대·폐부종·흉수 다중 소견 탐지 | 의료영상 데이터 분석·데이터셋 구축, Streamlit 웹 개발, 모델·Grad-CAM 연동 및 PDF 보고서 구현 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) · [Code](https://github.com/Hyeryeong16/CXR-Insight) |
-| **ASMR Recommender**<br>Personal Project · In Development | 사용자 취향 기반 콘텐츠 추천 서비스 | 추천 방식 설계, 사용자 행동 반영 및 AI 개발 도구 활용 웹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [Code](https://github.com/chaeiiii/asmr-recommender) |
+| **ASMR Recommender**<br>Personal Project · In Development | 사용자 취향 및 행동 데이터 기반 개인화 ASMR 추천 서비스 | 콘텐츠 데이터 수집·가공, 사용자 선호도 정량화, 행동 데이터 설계, 개인화 추천 및 랭킹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [Code](https://github.com/chaeiiii/asmr-recommender) |
 
 <details>
 <summary><strong>프로젝트별 수행 업무 및 결과 더 보기</strong></summary>
@@ -116,17 +116,23 @@
 [소스코드](https://github.com/Hyeryeong16/CXR-Insight) · [최종 평가 결과](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/metrics_binary_with_ci.csv)
 
 ### [ASMR Recommender](https://github.com/chaeiiii/asmr-recommender)
-*Personalization · Personal Project · In Development*
+*User Behavior Data · Personalized Recommendation · Personal Project · In Development*
 
-원하는 ASMR 콘텐츠를 찾기 어려웠던 경험을 바탕으로 사용자 취향과 반응을 반영하는 개인화 추천 서비스를 기획했습니다.
+ASMR은 수면, 휴식, 집중 등을 목적으로 이용하는 콘텐츠로, 소리의 종류와 음성 유무, 속도 등에 따라 개인별 취향이 다릅니다. 유튜브에서 자신의 취향에 맞는 ASMR 영상을 찾기 위해 여러 검색어를 입력하거나 영상을 하나씩 재생해 확인해야 했고, 잠들기 전에는 예능이나 쇼츠를 시청하다 취침 시간이 늦어지는 경험이 있었습니다. 이를 바탕으로 사용자 취향과 행동 데이터를 활용한 개인화 ASMR 추천 서비스를 기획·개발했습니다.
 
-- 콘텐츠 유형 및 사용자 선호 정보 구조화
-- 좋아요, 싫어요, 저장, 스킵 등 사용자 행동별 추천 반영 흐름 설계
-- 생성형 AI 개발 도구를 활용한 웹 애플리케이션 구현
+**주요 수행 업무**
 
-**Current Status:** 콘텐츠 기반 추천 프로토타입으로 최종 배포와 릴리스 검증은 완료되지 않았습니다.
+- YouTube Data API 기반 영상 메타데이터 수집·가공 및 6개 특성군, 27개 표준 분류 키를 활용한 콘텐츠 분류 체계 구축
+- PostgreSQL 기반 13개 관계형 테이블 설계 및 SQLAlchemy를 활용한 데이터 조회·조인·필터링
+- 초기 청취 테스트와 선호도 응답을 활용한 사용자별 취향 정량화
+- 좋아요·싫어요·스킵·저장 등 사용자 행동별 의미 정의 및 추천 반영 기준 설계
+- 콘텐츠 분류 신뢰도와 사용자 선호 점수 기반 개인화 추천 및 랭킹 로직 구현
+- 중복 선호도 반영 방지, 콘텐츠 유효성 검토 및 추천 근거·알고리즘 버전 관리
 
-**Project Stack:** Next.js · TypeScript · FastAPI · PostgreSQL · Docker
+**Current Status:** 콘텐츠 기반 추천 MVP 구현 단계. 최종 릴리스 검증 및 운영 배포는 완료되지 않았으며, Funnel·Cohort·Retention 분석, KPI 대시보드 및 A/B 테스트는 후속 개발 계획입니다.
+
+**Project Stack:** Python · SQL · PostgreSQL · SQLAlchemy · YouTube Data API · FastAPI · Next.js · TypeScript · Docker
+
 
 </details>
 
@@ -135,9 +141,11 @@
 | 분야 | 기술 | 활용 경험 |
 | --- | --- | --- |
 | **Programming Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-38536C?style=flat-square) | 데이터 추출 및 처리, 분석 코드 작성 |
-| **Data Analysis** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) | 데이터 전처리 및 통합, 결측률과 데이터 품질 검토 |
+| **Data Analysis** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) | 다양한 데이터 소스의 수집·추출·통합, 데이터 전처리, 변수 구성, 통계 분석 및 데이터 품질 검토 |
+| **User Behavior & Personalization** | `Python` · `SQL` · `PostgreSQL` | 사용자 행동 데이터 설계, 콘텐츠 특성 분류, 사용자 선호도 정량화 및 개인화 추천·랭킹 로직 구현 |
+| **Database & Data Processing** | `PostgreSQL` · `SQLAlchemy` · `Alembic` · `DBeaver` | 관계형 데이터베이스 설계, 데이터 조회·조인·필터링, 중복 방지 및 데이터 유효성 관리 |
 | **Machine Learning & Deep Learning** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-survival](https://img.shields.io/badge/scikit--survival-38536C?style=flat-square) ![TabPFN](https://img.shields.io/badge/TabPFN-38536C?style=flat-square) | 예측 모델 학습, 생존분석, 성능 비교 및 예측 결과 해석 |
 | **Generative AI & RAG** | ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-B28A16?style=flat-square&logo=huggingface&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-38536C?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-49766B?style=flat-square) | 문서 청킹, 임베딩, 벡터 검색 및 관련도 재정렬, LLM 연동 |
 | **Bioinformatics** | `Trim Galore` · `Bowtie2` · `SAMtools` · `Sambamba` · `MACS3` · `BEDTools` · `deepTools` · `HOMER` · `ROSE` · `IGV` · `UCSC Genome Browser` | 시퀀싱 데이터 처리, 유전체 영역 통합, 신호 비교 및 시각화 |
-| **Application Development** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-38536C?style=flat-square) | 분석 결과 대시보드 구현, API 기반 기능 연동 및 데이터베이스 활용 경험 |
+| **Application Development** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-38536C?style=flat-square) | 분석 결과 시각화, API 기반 기능 연동 및 데이터 기반 웹서비스 구현 |
 | **Development Environment & Tools** | ![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white) ![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) | Linux 서버 환경 분석, 개발 환경 및 코드 버전 관리 |
