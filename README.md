@@ -14,13 +14,48 @@
 
 ## Selected Projects
 
-| 프로젝트 | 주요 내용 | 담당 역할 | 링크 |
-| --- | --- | --- | --- |
-| **KIRC Genomic<br>Prognosis**<br>Personal Project | 임상·유전자 발현 기반<br>신장암 예후 예측 | 데이터 통합, CoxNet 생존분석<br>모델 평가, Streamlit 구현 | [상세](https://chaeiiii.github.io/index.html#kirc)<br>[코드](https://github.com/chaeiiii/kirc-genomic-prognosis) |
-| **HeartLink**<br>Team Project<br>In Progress | 심부전 30일 재입원 예측<br>및 퇴원 관리 지원 | 환자 선정, 임상데이터 추출·전처리<br>모델 비교 실험 참여<br>RAG·LLM 및 퇴원 관리 지원 기능 전담 | [상세](https://chaeiiii.github.io/index.html#heartlink) |
-| **Epigenomic Analysis<br>of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른<br>인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합<br>유전체 영역 비교, 결과 검증·시각화 | [상세](https://chaeiiii.github.io/index.html#enhancers) |
-| **CXR-Insight**<br>Team Project | 흉부 X-ray 다중 소견 탐지<br>(심비대·폐부종·흉수) | 의료영상 EDA, 메타데이터 통합·샘플링<br>데이터 품질 검토<br>Streamlit 추론·시각화, PDF 보고서 구현 | [상세](https://chaeiiii.github.io/index.html#cxr)<br>[코드](https://github.com/Hyeryeong16/CXR-Insight) |
-| **ASMR Recommender**<br>Personal Project<br>In Progress | 취향·행동 데이터 기반<br>개인화 ASMR 추천 서비스 | 콘텐츠 데이터 수집·가공<br>사용자 선호도 정량화, 행동 데이터 설계<br>개인화 추천·랭킹 구현 | [상세](https://chaeiiii.github.io/index.html#asmr)<br>[코드](https://github.com/chaeiiii/asmr-recommender) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="23%">프로젝트</th>
+      <th width="25%">주요 내용</th>
+      <th width="36%">담당 역할</th>
+      <th width="16%">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td><strong>KIRC Genomic Prognosis</strong><br><sub>Personal Project</sub></td>
+    <td>임상·유전자 발현 기반 신장암 예후 예측</td>
+    <td>데이터 통합, CoxNet 생존분석<br>모델 평가, Streamlit 구현</td>
+    <td align="center"><a href="https://chaeiiii.github.io/index.html#kirc"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/chaeiiii/kirc-genomic-prognosis"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td><strong>HeartLink</strong><br><sub>Team Project · In Progress</sub></td>
+    <td>심부전 30일 재입원 예측 및 퇴원 관리 지원</td>
+    <td>환자 선정, 임상데이터 추출·전처리<br>모델 비교 실험 참여<br>RAG·LLM 및 퇴원 관리 지원 기능 전담</td>
+    <td align="center"><a href="https://chaeiiii.github.io/index.html#heartlink"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td><strong>Epigenomic Analysis of Enhancers</strong><br><sub>Undergraduate Thesis</sub></td>
+    <td>전사인자 결합에 따른 인핸서 활성 특성 분석</td>
+    <td>시퀀싱 데이터 처리·통합<br>유전체 영역 비교, 결과 검증·시각화</td>
+    <td align="center"><a href="https://chaeiiii.github.io/index.html#enhancers"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td><strong>CXR-Insight</strong><br><sub>Team Project</sub></td>
+    <td>흉부 X-ray 다중 소견 탐지 (심비대·폐부종·흉수)</td>
+    <td>의료영상 EDA, 메타데이터 통합·샘플링<br>데이터 품질 검토<br>Streamlit 추론·시각화, PDF 보고서 구현</td>
+    <td align="center"><a href="https://chaeiiii.github.io/index.html#cxr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/Hyeryeong16/CXR-Insight"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td><strong>ASMR Recommender</strong><br><sub>Personal Project · In Progress</sub></td>
+    <td>취향·행동 데이터 기반 개인화 ASMR 추천 서비스</td>
+    <td>콘텐츠 데이터 수집·가공<br>사용자 선호도 정량화, 행동 데이터 설계<br>개인화 추천·랭킹 구현</td>
+    <td align="center"><a href="https://chaeiiii.github.io/index.html#asmr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/chaeiiii/asmr-recommender"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
+  </tr>
+  </tbody>
+</table>
 
 <details>
 <summary><strong>프로젝트별 수행 업무 및 결과 더 보기</strong></summary>
