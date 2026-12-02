@@ -14,13 +14,13 @@
 
 ## Selected Projects
 
-| 프로젝트 | 주요 내용 | 담당 역할 | 관련 링크 |
+| 프로젝트 | 주요 내용 | 담당 역할 | 링크 |
 | --- | --- | --- | --- |
-| **KIRC Genomic Prognosis**<br>Personal Project | 임상·유전자 발현 기반 신장암 예후 예측 | 데이터 통합, CoxNet 생존분석, 모델 평가, Streamlit 구현 | [상세 보기](https://chaeiiii.github.io/index.html#kirc) · [코드](https://github.com/chaeiiii/kirc-genomic-prognosis) |
-| **HeartLink**<br>Team Project · In Progress | 심부전 30일 재입원 예측 및 퇴원 관리 지원 | 환자 선정·임상데이터 추출 및 전처리·모델 비교 실험 참여, RAG·LLM 및 퇴원 관리 지원 기능 개발 전담 | [상세 보기](https://chaeiiii.github.io/index.html#heartlink) |
-| **Epigenomic Analysis of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른 인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합, 유전체 영역 비교, 결과 검증 및 시각화 | [상세 보기](https://chaeiiii.github.io/index.html#enhancers) |
-| **CXR-Insight**<br>Team Project | 흉부 X-ray 기반 심비대·폐부종·흉수 다중 소견 탐지 | 의료영상 EDA, 메타데이터 통합·샘플링, 데이터 품질 검토, Streamlit 추론·시각화 및 PDF 보고서 구현 | [상세 보기](https://chaeiiii.github.io/index.html#cxr) · [코드](https://github.com/Hyeryeong16/CXR-Insight) |
-| **ASMR Recommender**<br>Personal Project · In Progress | 사용자 취향 및 행동 데이터 기반 개인화 ASMR 추천 서비스 | 콘텐츠 데이터 수집·가공, 사용자 선호도 정량화, 행동 데이터 설계, 개인화 추천 및 랭킹 구현 | [상세 보기](https://chaeiiii.github.io/index.html#asmr) · [코드](https://github.com/chaeiiii/asmr-recommender) |
+| **KIRC Genomic<br>Prognosis**<br>Personal Project | 임상·유전자 발현 기반<br>신장암 예후 예측 | 데이터 통합, CoxNet 생존분석<br>모델 평가, Streamlit 구현 | [상세](https://chaeiiii.github.io/index.html#kirc)<br>[코드](https://github.com/chaeiiii/kirc-genomic-prognosis) |
+| **HeartLink**<br>Team Project<br>In Progress | 심부전 30일 재입원 예측<br>및 퇴원 관리 지원 | 환자 선정, 임상데이터 추출·전처리<br>모델 비교 실험 참여<br>RAG·LLM 및 퇴원 관리 지원 기능 전담 | [상세](https://chaeiiii.github.io/index.html#heartlink) |
+| **Epigenomic Analysis<br>of Enhancers**<br>Undergraduate Thesis | 전사인자 결합에 따른<br>인핸서 활성 특성 분석 | 시퀀싱 데이터 처리·통합<br>유전체 영역 비교, 결과 검증·시각화 | [상세](https://chaeiiii.github.io/index.html#enhancers) |
+| **CXR-Insight**<br>Team Project | 흉부 X-ray 다중 소견 탐지<br>(심비대·폐부종·흉수) | 의료영상 EDA, 메타데이터 통합·샘플링<br>데이터 품질 검토<br>Streamlit 추론·시각화, PDF 보고서 구현 | [상세](https://chaeiiii.github.io/index.html#cxr)<br>[코드](https://github.com/Hyeryeong16/CXR-Insight) |
+| **ASMR Recommender**<br>Personal Project<br>In Progress | 취향·행동 데이터 기반<br>개인화 ASMR 추천 서비스 | 콘텐츠 데이터 수집·가공<br>사용자 선호도 정량화, 행동 데이터 설계<br>개인화 추천·랭킹 구현 | [상세](https://chaeiiii.github.io/index.html#asmr)<br>[코드](https://github.com/chaeiiii/asmr-recommender) |
 
 <details>
 <summary><strong>프로젝트별 수행 업무 및 결과 더 보기</strong></summary>
