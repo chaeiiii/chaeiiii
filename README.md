@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#enhancers"><img src="https://chaeiiii.github.io/enhancer_cover_clean_actual.png" width="240" alt="Enhancer Characterization 실제 연구 결과 배너"></a><br><strong>Epigenomic Analysis of Enhancers</strong><br><sub>Undergraduate Thesis</sub></td>
-    <td width="52%" valign="top"><p><strong>전사인자 결합에 따른 인핸서 활성 특성 분석</strong><br><small>Characterization of Enhancers Based on Transcription Factor Binding in Mouse Embryonic Stem Cells</small></p><ul><li>마우스 배아줄기세포 ATAC-seq·ChIP-seq·GRO-seq 전처리 및 통합 분석</li><li>활성 인핸서 식별 및 ROSE 기반 슈퍼·일반 인핸서 분류</li><li>OSKN 결합 패턴에 따른 H3K27ac 신호 및 eRNA 전사 활성 비교</li><li>유전체 영역 비교, 결과 검증·시각화</li></ul><code>Linux</code> <code>Bash</code> <code>Bowtie2</code> <code>MACS3</code> <code>BEDTools</code> <code>deepTools</code> <code>ROSE</code></td>
+    <td width="52%" valign="top"><p><strong>전사인자 결합에 따른 인핸서 활성 특성 분석</strong><br><sub><sup>Characterization of Enhancers Based on Transcription Factor Binding in Mouse Embryonic Stem Cells</sup></sub></p><ul><li>마우스 배아줄기세포 ATAC-seq·ChIP-seq·GRO-seq 전처리 및 통합 분석</li><li>활성 인핸서 식별 및 ROSE 기반 슈퍼·일반 인핸서 분류</li><li>OSKN 결합 패턴에 따른 H3K27ac 신호 및 eRNA 전사 활성 비교</li><li>유전체 영역 비교, 결과 검증·시각화</li></ul><code>Linux</code> <code>Bash</code> <code>Bowtie2</code> <code>MACS3</code> <code>BEDTools</code> <code>deepTools</code> <code>ROSE</code></td>
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#enhancers"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
   </tr>
   <tr>
