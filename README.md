@@ -18,7 +18,7 @@
   <thead><tr><th width="30%">Project</th><th width="52%">Description &amp; Contributions</th><th width="18%">Links</th></tr></thead>
   <tbody>
   <tr>
-    <td width="30%" align="center" valign="middle"><strong>KIRC Genomic Prognosis</strong><br><sub>Personal Project</sub></td>
+    <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#kirc"><img src="https://chaeiiii.github.io/kirc_cover_final_actual.png" width="240" alt="KIRC Genomic Prognosis 소개 배너"></a><br><strong>KIRC Genomic Prognosis</strong><br><sub>Personal Project</sub></td>
     <td width="52%" valign="top"><p><strong>임상·유전자 발현 기반 신장암 예후 예측</strong></p><ul><li>데이터 통합, CoxNet 생존분석</li><li>모델 평가, Streamlit 구현</li></ul><code>Python</code> <code>Pandas</code> <code>scikit-survival</code> <code>Streamlit</code></td>
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#kirc"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/chaeiiii/kirc-genomic-prognosis"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
   </tr>
