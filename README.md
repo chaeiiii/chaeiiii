@@ -161,7 +161,7 @@ FastAPI 기반 관리 계획 API, 환자 교육용 근거 검색 고도화 및 �
 
 **프로젝트 성과 | Team Results & Validation**
 
-- 초기 학습 영상 10,000장 중 다운로드 실패 영상 1장 제외, 최종 데이터셋 13,360장(Train 9,999 / Validation 1,077 / Test 2,284)
+- 초기 선정한 학습 영상 10,000장 중 파일 접근이 불가능한 영상 1장 제외, 최종 데이터셋 13,360장(Train 9,999 / Validation 1,077 / Test 2,284)
 - 최종 모델: ImageNet 사전학습 DenseNet121, U-ignore, 클래스 가중치
 - 내부 Test Macro AUROC 0.7897, 평균 양성 F1 0.6916
 - 소견별 Test AUROC: 심비대 0.734, 폐부종 0.791, 흉수 0.844
