@@ -43,9 +43,9 @@
     <td align="center"><a href="https://chaeiiii.github.io/index.html#enhancers"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
   </tr>
   <tr>
-    <td><strong>CXR-Insight</strong><br><sub>Team Project</sub><br><br><code>Python</code> <code>Pandas</code> <code>PyTorch</code> <code>Streamlit</code></td>
+    <td><strong>CXR-Insight</strong><br><sub>Team Project</sub><br><br><code>Python</code> <code>Pandas</code> <code>PyTorch</code> <code>TorchXRayVision</code> <code>Streamlit</code></td>
     <td>흉부 X-ray 다중 소견 탐지 (심비대·폐부종·흉수)</td>
-    <td>의료영상 EDA, 메타데이터 통합·샘플링<br>데이터 품질 검토<br>Streamlit 추론·시각화, PDF 보고서 구현</td>
+    <td>의료영상 EDA 및 데이터셋 구축·검증<br>DenseNet121·TorchXRayVision 모델 학습<br>소견별 임계값 탐색 및 성능 비교<br>Streamlit 추론·시각화, PDF 보고서 구현</td>
     <td align="center"><a href="https://chaeiiii.github.io/index.html#cxr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/Hyeryeong16/CXR-Insight"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
   </tr>
   <tr>
@@ -146,26 +146,32 @@ FastAPI 기반 관리 계획 API, 환자 교육용 근거 검색 고도화 및 �
 
 **주요 수행 업무 | My Contributions**
 
-- MIMIC-CXR-JPG의 CheXpert, Metadata, Split 데이터 구조와 환자·검사·이미지 식별자 관계 파악 및 메타데이터 병합
-- 소견별 양성·음성·결측·불확실 라벨 분포, 단일·복합 소견 분포 탐색적 분석(EDA)
-- AP·PA 촬영 영상 선정 및 촬영 방향 비율을 유지한 학습 데이터 샘플링
-- 이미지 중복 및 학습·검증·테스트 데이터 간 환자 중복 여부 점검 등 데이터 품질 검토
-- Streamlit 기반 이미지 업로드, 모델 추론 결과 표시, 확대 가능한 영상 뷰어 및 소견별 Grad-CAM 연동
-- 예측 결과와 시각화 자료를 포함한 PDF 보고서 생성·다운로드 기능 구현
+- MIMIC-CXR-JPG 기반 데이터 구조 및 라벨 분포 분석, 메타데이터 통합
+- AP/PA 촬영 방향을 고려한 학습 데이터 선정 및 환자 단위 중복 검증
+- DenseNet121 기반 U-ignore 전처리 및 파일럿·본 학습
+- Validation 데이터 기반 소견별 판정 임계값 탐색
+- 입력 해상도 비교 및 TorchXRayVision 기반 의료영상 사전학습 모델 학습·평가
+- Streamlit 기반 모델 추론 연동, Plotly·Grad-CAM 시각화 및 ReportLab PDF 보고서 생성
 
-**팀 결과 및 검증 | Team Results & Validation**
+**개인 실험 결과 | Experimental Results**
 
-- 최종 데이터셋: 이미지 13,360장 (Train 9,999 / Validation 1,077 / Test 2,284)
-- 최종 모델: DenseNet121 (ImageNet 사전학습), U-ignore, 학습 데이터 분포 기반 클래스 가중치 적용
-- Validation 기반 소견별 판정 임계값 검토 및 독립 Test 데이터 성능 평가
-- Test AUROC: 심비대 0.734, 폐부종 0.791, 흉수 0.844
-- 소견별 민감도·특이도·F1, Bootstrap 기반 95% 신뢰구간, 혼동행렬 및 단일·복합 소견 그룹별 성능 비교
+- 소견별 임계값 탐색: 심비대 Validation 양성 F1-score 0.493 → 0.637
+- 입력 해상도 224×224 및 320×320 비교: Validation AUROC +0.0051, Macro F1 −0.0154
+- TorchXRayVision 학습·평가: 최저 Validation Loss 0.5201(Epoch 5), 과적합 경향 확인
+
+**프로젝트 성과 | Team Results & Validation**
+
+- 초기 학습 영상 10,000장 중 다운로드 실패 영상 1장 제외, 최종 데이터셋 13,360장(Train 9,999 / Validation 1,077 / Test 2,284)
+- 최종 모델: ImageNet 사전학습 DenseNet121, U-ignore, 클래스 가중치
+- 내부 Test Macro AUROC 0.7897, 평균 양성 F1 0.6916
+- 소견별 Test AUROC: 심비대 0.734, 폐부종 0.791, 흉수 0.844
+- NIH ChestX-ray14 영상 1,000장 외부 평가, Bootstrap 신뢰구간 및 복합 소견 판정 성능 분석
 
 **한계 및 검증 범위 | Limitations**
 
-위 성능 및 모델 비교·임계값 분석은 팀 전체 결과입니다. 교육·연구용 프로젝트로 실제 임상적 유효성은 검증하지 않았습니다. 세 소견이 모두 결측인 사례는 제외하고 나머지 결측 라벨은 음성으로 처리했으며, 불확실 라벨은 해당 소견의 학습 손실 및 소견별 평가에서 제외했습니다. Grad-CAM은 실제 병변 위치를 확정하지 않습니다.
+개인 임계값 탐색 결과는 Validation 실험이며 팀 최종 Test 평가와 구분합니다. 결측 라벨의 음성 대체 가정과 데이터 출처별 성능 차이에 대한 추가 검증이 필요합니다. Grad-CAM은 실제 병변 위치를 확정하지 않으며, 교육·연구용 프로젝트로 임상적 유효성은 검증하지 않았습니다.
 
-**기술 스택 | Tech Stack:** Python · Pandas · NumPy · Matplotlib · Seaborn · PyTorch · Streamlit · Plotly · Pillow · ReportLab
+**기술 스택 | Tech Stack:** Python · Pandas · NumPy · Matplotlib · Seaborn · PyTorch · TorchXRayVision · Streamlit · Plotly · Grad-CAM · Pillow · ReportLab · Linux · Git
 
 [소스코드](https://github.com/Hyeryeong16/CXR-Insight) · [최종 평가 결과](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/metrics_binary_with_ci.csv) · [그룹별 성능](https://github.com/Hyeryeong16/CXR-Insight/blob/main/evaluation/results/finding_groups.csv)
 
