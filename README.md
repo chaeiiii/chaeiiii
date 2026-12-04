@@ -33,7 +33,7 @@
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#enhancers"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
   </tr>
   <tr>
-    <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#cxr"><img src="https://chaeiiii.github.io/CE45A56C-C653-4CC2-98AA-D72A44220B5E.png" width="240" alt="CXR-Insight 소개 배너"></a><br><strong>CXR-Insight</strong><br><sub>Team Project</sub></td>
+    <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#cxr"><img src="https://chaeiiii.github.io/cxr_cover_clean_actual.png" width="240" alt="CXR-Insight 소개 배너"></a><br><strong>CXR-Insight</strong><br><sub>Team Project</sub></td>
     <td width="52%" valign="top"><p><strong>흉부 X-ray 다중 소견 탐지 (심비대·폐부종·흉수)</strong></p><ul><li>의료영상 EDA 및 데이터셋 구축·검증</li><li>DenseNet121·TorchXRayVision 모델 학습</li><li>소견별 임계값 탐색 및 성능 비교</li><li>Streamlit 추론·시각화, PDF 보고서 구현</li></ul><code>Python</code> <code>Pandas</code> <code>PyTorch</code> <code>TorchXRayVision</code> <code>Streamlit</code></td>
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#cxr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/Hyeryeong16/CXR-Insight"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
   </tr>
