@@ -142,7 +142,7 @@ FastAPI 기반 관리 계획 API, 환자 교육용 근거 검색 고도화 및 �
 ### [CXR-Insight](https://github.com/Hyeryeong16/CXR-Insight)
 *Team Project · Exploratory Data Analysis · Data Quality · Medical Imaging · Deep Learning*
 
-하나의 흉부 X-ray에서 심비대(심장 크기 증가), 폐부종(폐에 체액이 축적된 상태), 흉수(흉막강에 체액이 축적된 상태)가 함께 나타날 수 있다는 점을 고려해, 세 소견을 동시에 예측하고 결과와 예측 근거 영역을 확인하는 웹 애플리케이션을 개발했습니다.
+흉부 X-ray에서 관찰되는 다양한 이상 소견 중 심부전과 관련된 심비대·폐부종·흉수를 분석 대상으로 선정했습니다. 여러 소견이 동시에 나타날 수 있다는 점을 고려하여 소견별 예측 확률과 판정 결과, 모델이 주목한 영상 영역을 확인할 수 있는 웹 애플리케이션을 개발했습니다.
 
 **주요 수행 업무 | My Contributions**
 
