@@ -38,7 +38,7 @@
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#cxr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/Hyeryeong16/CXR-Insight"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
   </tr>
   <tr>
-    <td width="30%" align="center" valign="middle"><strong>ASMR Recommender</strong><br><sub>Personal Project · In Progress</sub></td>
+    <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#asmr"><img src="https://chaeiiii.github.io/51561D60-7EDB-424D-AA5F-48134CF798C0.png" width="240" alt="ASMR Recommender 콘텐츠 분류 및 추천 시스템 소개 배너"></a><br><strong>ASMR Recommender</strong><br><sub>Personal Project · In Progress</sub></td>
     <td width="52%" valign="top"><p><strong>취향·행동 데이터 기반 개인화 ASMR 추천 서비스</strong></p><ul><li>콘텐츠 데이터 수집·가공</li><li>사용자 선호도 정량화, 행동 데이터 설계</li><li>개인화 추천·랭킹 구현</li></ul><code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>FastAPI</code> <code>Next.js</code></td>
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#asmr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/chaeiiii/asmr-recommender"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
   </tr>
