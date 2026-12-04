@@ -14,91 +14,36 @@
 
 ## Selected Projects
 
-### KIRC Genomic Prognosis
-<sub>Personal Project</sub>
-
-**임상·유전자 발현 기반 신장암 예후 예측**
-
-**My Contributions**
-
-- 데이터 통합, CoxNet 생존분석
-- 모델 평가, Streamlit 구현
-
-<code>Python</code> <code>Pandas</code> <code>scikit-survival</code> <code>Streamlit</code>
-
-<a href="https://chaeiiii.github.io/index.html#kirc"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/chaeiiii/kirc-genomic-prognosis"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-
----
-
-### HeartLink
-<sub>Team Project · In Progress</sub>
-
-**심부전 30일 재입원 예측 및 퇴원 관리 지원**
-
-**My Contributions**
-
-- 환자 선정, 임상데이터 추출·전처리
-- 모델 비교 실험 참여
-- RAG·LLM 및 퇴원 관리 지원 기능 전담
-
-<code>Python</code> <code>SQL</code> <code>FAISS</code> <code>Ollama</code> <code>FastAPI</code>
-
-<a href="https://chaeiiii.github.io/index.html#heartlink"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a>
-
----
-
-### Epigenomic Analysis of Enhancers
-<sub>Undergraduate Thesis</sub>
-
-**전사인자 결합에 따른 인핸서 활성 특성 분석**
-
-**My Contributions**
-
-- 시퀀싱 데이터 처리·통합
-- 유전체 영역 비교, 결과 검증·시각화
-
-<code>Linux</code> <code>Bash</code> <code>Bowtie2</code> <code>MACS3</code> <code>BEDTools</code> <code>deepTools</code>
-
-<a href="https://chaeiiii.github.io/index.html#enhancers"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a>
-
----
-
-### CXR-Insight
-<sub>Team Project</sub>
-
-**흉부 X-ray 다중 소견 탐지 (심비대·폐부종·흉수)**
-
-<a href="https://chaeiiii.github.io/index.html#cxr"><img align="left" src="https://chaeiiii.github.io/CE45A56C-C653-4CC2-98AA-D72A44220B5E.png" width="280" alt="CXR-Insight 소개 배너"></a>
-
-**My Contributions**
-
-- 의료영상 EDA 및 데이터셋 구축·검증
-- DenseNet121·TorchXRayVision 모델 학습
-- 소견별 임계값 탐색 및 성능 비교
-- Streamlit 추론·시각화, PDF 보고서 구현
-
-<br clear="all">
-
-<code>Python</code> <code>Pandas</code> <code>PyTorch</code> <code>TorchXRayVision</code> <code>Streamlit</code>
-
-<a href="https://chaeiiii.github.io/index.html#cxr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/Hyeryeong16/CXR-Insight"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-
----
-
-### ASMR Recommender
-<sub>Personal Project · In Progress</sub>
-
-**취향·행동 데이터 기반 개인화 ASMR 추천 서비스**
-
-**My Contributions**
-
-- 콘텐츠 데이터 수집·가공
-- 사용자 선호도 정량화, 행동 데이터 설계
-- 개인화 추천·랭킹 구현
-
-<code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>FastAPI</code> <code>Next.js</code>
-
-<a href="https://chaeiiii.github.io/index.html#asmr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a> <a href="https://github.com/chaeiiii/asmr-recommender"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+<table width="100%">
+  <thead><tr><th width="30%">Project</th><th width="52%">Description &amp; Contributions</th><th width="18%">Links</th></tr></thead>
+  <tbody>
+  <tr>
+    <td width="30%" align="center" valign="middle"><strong>KIRC Genomic Prognosis</strong><br><sub>Personal Project</sub></td>
+    <td width="52%" valign="top"><p><strong>임상·유전자 발현 기반 신장암 예후 예측</strong></p><ul><li>데이터 통합, CoxNet 생존분석</li><li>모델 평가, Streamlit 구현</li></ul><code>Python</code> <code>Pandas</code> <code>scikit-survival</code> <code>Streamlit</code></td>
+    <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#kirc"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/chaeiiii/kirc-genomic-prognosis"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td width="30%" align="center" valign="middle"><strong>HeartLink</strong><br><sub>Team Project · In Progress</sub></td>
+    <td width="52%" valign="top"><p><strong>심부전 30일 재입원 예측 및 퇴원 관리 지원</strong></p><ul><li>환자 선정, 임상데이터 추출·전처리</li><li>모델 비교 실험 참여</li><li>RAG·LLM 및 퇴원 관리 지원 기능 전담</li></ul><code>Python</code> <code>SQL</code> <code>FAISS</code> <code>Ollama</code> <code>FastAPI</code></td>
+    <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#heartlink"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td width="30%" align="center" valign="middle"><strong>Epigenomic Analysis of Enhancers</strong><br><sub>Undergraduate Thesis</sub></td>
+    <td width="52%" valign="top"><p><strong>전사인자 결합에 따른 인핸서 활성 특성 분석</strong></p><ul><li>시퀀싱 데이터 처리·통합</li><li>유전체 영역 비교, 결과 검증·시각화</li></ul><code>Linux</code> <code>Bash</code> <code>Bowtie2</code> <code>MACS3</code> <code>BEDTools</code> <code>deepTools</code></td>
+    <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#enhancers"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#cxr"><img src="https://chaeiiii.github.io/CE45A56C-C653-4CC2-98AA-D72A44220B5E.png" width="240" alt="CXR-Insight 소개 배너"></a><br><strong>CXR-Insight</strong><br><sub>Team Project</sub></td>
+    <td width="52%" valign="top"><p><strong>흉부 X-ray 다중 소견 탐지 (심비대·폐부종·흉수)</strong></p><ul><li>의료영상 EDA 및 데이터셋 구축·검증</li><li>DenseNet121·TorchXRayVision 모델 학습</li><li>소견별 임계값 탐색 및 성능 비교</li><li>Streamlit 추론·시각화, PDF 보고서 구현</li></ul><code>Python</code> <code>Pandas</code> <code>PyTorch</code> <code>TorchXRayVision</code> <code>Streamlit</code></td>
+    <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#cxr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/Hyeryeong16/CXR-Insight"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td width="30%" align="center" valign="middle"><strong>ASMR Recommender</strong><br><sub>Personal Project · In Progress</sub></td>
+    <td width="52%" valign="top"><p><strong>취향·행동 데이터 기반 개인화 ASMR 추천 서비스</strong></p><ul><li>콘텐츠 데이터 수집·가공</li><li>사용자 선호도 정량화, 행동 데이터 설계</li><li>개인화 추천·랭킹 구현</li></ul><code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>FastAPI</code> <code>Next.js</code></td>
+    <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#asmr"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/chaeiiii/asmr-recommender"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
+  </tr>
+  </tbody>
+</table>
 
 <details>
 <summary><strong>프로젝트별 수행 업무 및 결과 더 보기</strong></summary>
