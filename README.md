@@ -23,7 +23,7 @@
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#kirc"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a><br><a href="https://github.com/chaeiiii/kirc-genomic-prognosis"><img alt="GitHub 소스코드" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a></td>
   </tr>
   <tr>
-    <td width="30%" align="center" valign="middle"><strong>HeartLink</strong><br><sub>Team Project · In Progress</sub></td>
+    <td width="30%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#heartlink"><img src="https://chaeiiii.github.io/6BFF9165-E42B-47F2-A76D-449C802333A5.png" width="240" alt="HeartLink 대시보드 및 서비스 흐름 소개 배너"></a><br><strong>HeartLink</strong><br><sub>Team Project · In Progress</sub></td>
     <td width="52%" valign="top"><p><strong>심부전 30일 재입원 예측 및 퇴원 관리 지원</strong></p><ul><li>환자 선정, 임상데이터 추출·전처리</li><li>모델 비교 실험 참여</li><li>RAG·LLM 및 퇴원 관리 지원 기능 전담</li></ul><code>Python</code> <code>SQL</code> <code>FAISS</code> <code>Ollama</code> <code>FastAPI</code></td>
     <td width="18%" align="center" valign="middle"><a href="https://chaeiiii.github.io/index.html#heartlink"><img alt="프로젝트 상세 포트폴리오" src="https://img.shields.io/badge/Portfolio-38536C?style=flat-square&amp;logo=readme&amp;logoColor=white"></a></td>
   </tr>
