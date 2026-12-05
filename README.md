@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/scientific-bento.svg" alt="Chaeyeon Lee — Bioinformatics, Medical AI and Data Science. Chungnam National University; Major in Convergent Bioscience and Informatics; double major in Bio AI Convergence; Molecular Epigenomics Lab undergraduate thesis: Epigenomic Analysis of Enhancers; Biomedical AI Training Program — 미래융합교육원 × 건양대학교병원; GIST Summer Research Internship (2025); ADsP and SQLD." width="800">
+  <img src="./assets/scientific-bento-v2.svg" alt="Chaeyeon Lee — Bioinformatics, Medical AI and Data Science. Chungnam National University; Major in Convergent Bioscience and Informatics; double major in Bio AI Convergence; Molecular Epigenomics Lab undergraduate thesis: Epigenomic Analysis of Enhancers; Biomedical AI Training Program — 미래융합교육원 × 건양대학교병원; GIST Summer Research Internship (2025); ADsP and SQLD." width="800">
 </p>
 
 <p align="center"><a href="https://chaeiiii.github.io/index.html"><strong>Portfolio Website ↗</strong></a></p>
