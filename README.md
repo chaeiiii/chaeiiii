@@ -2,7 +2,9 @@
   <img src="./assets/scientific-bento-v3.svg" alt="Chaeyeon Lee — Bioinformatics, Medical AI and Data Science. Chungnam National University; Major in Convergent Bioscience and Informatics; double major in Bio AI Convergence; Molecular Epigenomics Lab undergraduate thesis: Epigenomic Analysis of Enhancers; Biomedical AI Training Program — 미래융합교육원 × 건양대학교병원; GIST Summer Research Internship (2025); ADsP (데이터분석 준전문가) and SQLD (SQL 개발자)." width="800">
 </p>
 
-<p align="center"><a href="https://chaeiiii.github.io/index.html"><strong>Portfolio Website ↗</strong></a></p>
+<h3 align="center">My Projects &amp; Experiences</h3>
+
+<p align="center">🌐 프로젝트와 연구 경험, 담당 업무 및 주요 성과는 <a href="https://chaeiiii.github.io/index.html"><strong>Portfolio Website</strong></a>에서 자세히 확인하실 수 있습니다.</p>
 
 ## About Me
 
