@@ -43,13 +43,13 @@
 
 ## Tech Stack
 
-| 분야 | 주요 기술 |
+| Category | Technologies |
 | --- | --- |
-| Data Analysis | Python · SQL · Pandas · NumPy |
-| Machine Learning & Deep Learning | scikit-learn · PyTorch · scikit-survival |
-| Generative AI & RAG | FAISS · Ollama · Sentence Transformers |
-| Database & Application | PostgreSQL · FastAPI · Streamlit |
-| Bioinformatics | Bowtie2 · BEDTools · deepTools · ROSE |
-| Development Environment | Linux · Bash · Git · Docker |
+| **Programming & Data Analysis** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4D77CF?style=flat-square&logo=numpy&logoColor=white) |
+| **Machine Learning & Deep Learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-survival](https://img.shields.io/badge/scikit--survival-526D88?style=flat-square) |
+| **Generative AI & RAG** | ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square&logo=ollama&logoColor=white) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-628B80?style=flat-square) |
+| **Database & Application** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **Bioinformatics** | ![Bowtie2](https://img.shields.io/badge/Bowtie2-49766B?style=flat-square) ![BEDTools](https://img.shields.io/badge/BEDTools-49766B?style=flat-square) ![deepTools](https://img.shields.io/badge/deepTools-49766B?style=flat-square) ![ROSE](https://img.shields.io/badge/ROSE-49766B?style=flat-square) |
+| **Development & Tools** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
 
 프로젝트별 세부 기술 및 실험 결과는 [Portfolio Website](https://chaeiiii.github.io/index.html)와 각 저장소에서 확인할 수 있습니다.
